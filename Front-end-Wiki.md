@@ -64,8 +64,8 @@
 ## HTML
 * A proper Doctype which triggers standards mode in your browser should always be used
 
-        <!-- HTML5 Doctype -->
-        <!doctype html>
+    <!-- HTML5 Doctype -->
+    <!doctype html>
 
 * All markup should be delivered as UTF8 as it is the most friendly for internationalisation (The meta charset tag
 should always be included before the title tag)
