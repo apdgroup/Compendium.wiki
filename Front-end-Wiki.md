@@ -1,5 +1,4 @@
-
-# Front-end Wiki			 
+	 
  
 #### This document contains guildelines and code snippets for the client technology practice of APD interact
 
