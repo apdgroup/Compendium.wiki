@@ -64,22 +64,28 @@
 ## HTML
 * A proper Doctype which triggers standards mode in your browser should always be used
 
-    <!-- HTML5 Doctype -->
-    <!doctype html>
+```html
+<!-- HTML5 Doctype -->
+<!doctype html>
+```
 
 * All markup should be delivered as UTF8 as it is the most friendly for internationalisation (The meta charset tag
 should always be included before the title tag)
 
-        <!-- HTML5 Character Encoding -->
-        <meta charset="UTF-8">
+```html
+<!-- HTML5 Character Encoding -->
+<meta charset="UTF-8">
+```
 
 * Add the viewport meta tag to ensure proper rendering on mobile devices
 
-        <!-- Ensure touch zooming -->
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <!-- If you need to disable zooming capabilities (meaning users are only able to scroll) 
-        implement the viewport meta tag as follow instead -->
-        <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, userscalable=no">    
+```html
+<!-- Ensure touch zooming -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- If you need to disable zooming capabilities (meaning users are only able to scroll) 
+implement the viewport meta tag as follow instead -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, userscalable=no">    
+```
 
 * Always prevent IE compatibility                
       
