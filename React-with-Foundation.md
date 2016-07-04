@@ -27,9 +27,12 @@ Then install a new instance of Foundation for Sites: `foundation new`
 
 ## React setup
 
-### 1. Create React.JS test script
+### 1. Create JSX folder
 
-Create a new folder called `jsx` in `/src/assets/`. All your React JSX files should be placed inside this folder.
+Create a new folder called `jsx` in `/src/assets/`. 
+All your React JSX files should be placed inside this folder.
+
+### 2. Add JSX script
 
 Copy the demo React.JS script into this new folder ***DOTO: add file***
 
@@ -37,5 +40,13 @@ Copy the demo React.JS script into this new folder ***DOTO: add file***
 
 React need to be pointed to a HTML tag which it will use to render the script.  For this example we will just create a new `<div>` tag inside the `index.html` content.
 
+```html
+<div class="row">
+  <div class="large-12 columns">
+    <div id="react-demo"><!-- react code rendered here --></div>
+  </div>
+</div> 
+```
 
+The demo script will be looking for a element with the ID `react-demo` like in the above.
 
