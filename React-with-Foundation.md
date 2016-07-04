@@ -18,12 +18,13 @@ For full details please see [Foundation 6 docs](http://foundation.zurb.com/sites
 
 ### 1. Install Foundation CLI
 
-First install the Foundation CLI: `npm install --global foundation-cli`
+First install the Foundation CLI: 
+```npm install --global foundation-cli```
 
 ### 2. Install Foundation for Sites
 
-Then install a new instance of Foundation for Sites: `foundation new` 
-
+Then install a new instance of Foundation for Sites: 
+```foundation new```
 
 ## React setup
 
