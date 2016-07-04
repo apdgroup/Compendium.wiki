@@ -4,6 +4,7 @@ This document was tested using the following versions
 
 * Node.js ???
 * Foundation for Sites 6.2.3 (with SASS)
+* React.js ???
 
 ## Environment setup
 
@@ -11,7 +12,11 @@ node
 
 ## Foundation setup
 
+### 1. Install Foundation CLI
+
 First install the Foundation CLI: `npm install --global foundation-cli`
+
+### 2. Install Foundation for Sites
 
 Then install a new instance of Foundation for Sites: `foundation new` 
 
