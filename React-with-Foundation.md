@@ -1,3 +1,5 @@
+# Work in progress
+
 ## Versions used:
 
 This document was tested using the following versions
@@ -12,6 +14,8 @@ node
 
 ## Foundation setup
 
+For full details please see [Foundation 6 docs](http://foundation.zurb.com/sites/docs/installation.html)
+
 ### 1. Install Foundation CLI
 
 First install the Foundation CLI: `npm install --global foundation-cli`
@@ -20,7 +24,6 @@ First install the Foundation CLI: `npm install --global foundation-cli`
 
 Then install a new instance of Foundation for Sites: `foundation new` 
 
-For full details please see [Foundation 6 docs](http://foundation.zurb.com/sites/docs/installation.html)
 
 ## React setup
 
